@@ -1,2 +1,2 @@
 # clone-tabnews
-curso.dev GitHub training
+TabNews clone for practicing GitHub workflows in Curso.dev
